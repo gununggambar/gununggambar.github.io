@@ -32,3 +32,13 @@ Domain dan cara pembuatan QR akan dilengkapi setelah domain dipilih.
 
 ## Setelah memperbarui isi
 Buka `sw.js` dan ganti `VERSI` (misalnya `gg-v1` menjadi `gg-v2`) supaya ponsel pengunjung memuat isi terbaru.
+
+## Bagian yang disembunyikan sementara
+Beberapa bagian belum ada datanya, jadi disembunyikan dengan kata `hidden` di `index.html`:
+- Linimasa 1907 dan 1970–80 (butuh sumber / cerita warga)
+- Kartu foto petani, panen, sangrai (butuh foto + cerita)
+- Saran seduh khusus (dari penyangrai / TPHP)
+- Kartu kontak WhatsApp / Instagram
+- Tautan ke halaman Kemitraan (`kemitraan.html`) dan kotak ajakannya
+
+Cara memunculkan lagi: buka `index.html` di GitHub (ikon pensil), cari kata `hidden` di bagian itu, hapus kata tersebut, isi datanya, lalu Commit.

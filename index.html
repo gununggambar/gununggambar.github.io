@@ -44,15 +44,18 @@
         <li><a href="#makna">Logo</a></li>
         <li><a href="#cerita">Cerita</a></li>
         <li><a href="#kebun">Kebun</a></li>
-        <li><a href="#kopi">Kopi</a></li>
+        <li><a href="#budidaya">Budidaya</a></li>
         <li><a href="#seduh">Cara seduh</a></li>
         <li><a href="#kunjungi">Kunjungi</a></li>
-        <li><a class="menu-sorot" href="kemitraan.html">Kemitraan</a></li>
+        <li hidden><a class="menu-sorot" href="kemitraan.html">Kemitraan</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
+<!-- CATATAN: bagian yang belum ada datanya disembunyikan dengan atribut "hidden".
+     Setelah data diisi, hapus kata hidden supaya bagian itu muncul lagi.
+     Halaman kemitraan.html juga belum ditautkan sampai datanya lengkap. -->
 <main id="isi">
 
 <!-- ================= BERANDA ================= -->
@@ -64,7 +67,7 @@
       <h1 id="judul-utama">Gunung Gambar <em>Coffee</em></h1>
       <p class="tagline">Robusta dari lereng <strong>petilasan Pangeran Sambernyawa</strong> di Ngawen, Gunungkidul. Tumbuh dari sejarah, dirawat oleh warga.</p>
       <div class="tombol-baris">
-        <a class="tombol utama" href="kemitraan.html">Peluang kemitraan <span class="panah" aria-hidden="true">→</span></a>
+        <a class="tombol utama" href="#budidaya">Panduan budidaya <span class="panah" aria-hidden="true">→</span></a>
         <a class="tombol garis" href="#cerita">Baca ceritanya</a>
       </div>
       <div class="fakta-hero">
@@ -133,9 +136,9 @@
         <p>Raden Mas Said, pendiri Mangkunegaran, dikenal pernah bertapa di puncak bukit batu Gunung Gambar.</p></li>
       <li><span class="tahun">Era VOC</span><h3>Jejak kopi pertama</h3>
         <p>Catatan di Perpustakaan Mangkunegaran menyebut tanaman kopi sudah tumbuh di kawasan ini sejak zaman VOC.</p></li>
-      <li><span class="tahun">1907</span><h3>Budidaya kopi tercatat</h3>
+      <li hidden><span class="tahun">1907</span><h3>Budidaya kopi tercatat</h3>
         <p><span class="isian">[KONFIRMASI SUMBER: catatan 1907]</span></p></li>
-      <li><span class="tahun">1970–80</span><h3>Penanaman kembali</h3>
+      <li hidden><span class="tahun">1970–80</span><h3>Penanaman kembali</h3>
         <p><span class="isian">[CERITA PENANAMAN KEMBALI DARI WARGA]</span></p></li>
       <li><span class="tahun">2018</span><h3>Bersama Fakultas Pertanian UGM</h3>
         <p>Program penghijauan dan konservasi dimulai. Pada 2021, ribuan bibit robusta ditanam di lahan sekitar tiga hektare.</p></li>
@@ -165,7 +168,7 @@
       <div><div class="angka">± 1 ton</div><p>Rata-rata hasil per tahun.</p></div>
       <div><div class="angka">12 bln</div><p>Kopi bisa dipanen sepanjang tahun.</p></div>
     </div>
-    <div class="kisi">
+    <div class="kisi" hidden>
       <article class="kartu-foto"><div class="foto-kosong">[FOTO PETANI / KEBUN]</div>
         <h3>Petani kami</h3><p><span class="isian">[NAMA &amp; CERITA SINGKAT PETANI]</span></p></article>
       <article class="kartu-foto"><div class="foto-kosong">[FOTO PANEN / PETIK MERAH]</div>
@@ -176,25 +179,63 @@
   </div>
 </section>
 
-<!-- ================= KOPI ================= -->
-<section class="bagian" id="kopi" aria-labelledby="judul-kopi">
+<!-- ================= BUDIDAYA (materi sosialisasi KKN-PPM UGM 2026) ================= -->
+<section class="bagian" id="budidaya" aria-labelledby="judul-budidaya">
   <div class="wadah">
     <div class="pembuka">
-      <p class="label-kecil"><span class="no" lang="jv">꧔</span>Kopi kami</p>
-      <h2 id="judul-kopi">Robusta Gunung Gambar</h2>
-      <p>Kopi kami <strong>belum dibuka untuk pemesanan (PO)</strong>. Saat ini fokus utama kelompok tani adalah meningkatkan produksi biji dari kebun.</p>
+      <p class="label-kecil"><span class="no" lang="jv">꧔</span>Budidaya</p>
+      <h2 id="judul-budidaya">Menanam kopi, dari bibit sampai panen</h2>
+      <p>Panduan sederhana untuk petani yang ingin mulai menanam kopi. Saat ini fokus kelompok tani adalah meningkatkan produksi biji, sehingga kopi Gunung Gambar <strong>belum dijual untuk umum</strong>.</p>
     </div>
-    <div class="produk-kisi">
-      <div class="produk segera">
-        <div class="wajah"><svg viewBox="0 0 200 128" aria-hidden="true"><use href="#logo"/></svg><span class="lencana">Segera hadir</span><span class="berat">50 g</span></div>
-        <div class="info"><div><h3>Robusta</h3><p class="ket">Kemasan sedang disiapkan</p></div></div>
-      </div>
-      <div class="produk segera">
-        <div class="wajah"><svg viewBox="0 0 200 128" aria-hidden="true"><use href="#logo"/></svg><span class="lencana">Segera hadir</span><span class="berat">100 g</span></div>
-        <div class="info"><div><h3>Robusta</h3><p class="ket">Kemasan sedang disiapkan</p></div></div>
-      </div>
+
+    <div class="alasan">
+      <div><h3>Perawatan ringan</h3><p>Kopi bisa jadi tambahan penghasilan pertanian dengan perawatan yang tidak berat.</p></div>
+      <div><h3>Panen sepanjang tahun</h3><p>Setelah berbuah, kopi bisa dipanen bertahun-tahun.</p></div>
+      <div><h3>Jadi sampingan</h3><p>Bukan pengganti padi dan sayur. Tani dan ternak tetap jalan seperti biasa.</p></div>
     </div>
-    <div class="ajakan">
+
+    <p class="tips"><b>Mulai dari sedikit:</b> 5–10 pohon di pinggir lahan sudah cukup. Modal kecil, pupuk bisa dari kandang sendiri. Kopi mulai berbuah sekitar 2–3 tahun setelah tanam.</p>
+
+    <ol class="tahap">
+      <li><h3>Rawat bibit</h3><ul>
+        <li>Bibit datang dalam polybag; rawat dulu sampai cukup besar.</li>
+        <li>Taruh di tempat teduh, jangan kena panas terik.</li>
+        <li>Siram pagi dan sore, jangan sampai tanah kering.</li>
+        <li>Cabut gulma yang tumbuh di polybag.</li></ul></li>
+      <li><h3>Siapkan tanah</h3><ul>
+        <li>Cangkul sampai gembur, buang batu dan akar besar.</li>
+        <li>Buat lubang ±25 cm dalam, ±50 cm lebar; pertahankan lapisan tanah atas.</li>
+        <li>Campur dengan pupuk kandang matang, ±0,5–1 kg per lubang.</li></ul></li>
+      <li><h3>Kapan pindah tanam</h3><ul>
+        <li>Daun sudah 4 pasang, tinggi lebih dari sejengkal.</li>
+        <li>Musim hujan sudah rutin, tanah sudah basah.</li>
+        <li>Lubang sudah dicampur pupuk minimal 1 minggu.</li>
+        <li>Pindahkan sore hari supaya bibit tidak layu.</li></ul></li>
+      <li><h3>Cara menanam</h3><ul>
+        <li>Siram bibit dulu supaya tanah polybag lembap.</li>
+        <li>Sobek polybag pelan-pelan, jaga tanah di akar jangan pecah.</li>
+        <li>Tanam sedalam tanah di polybag, padatkan, lalu siram.</li>
+        <li>Pilih tempat agak teduh; jarak antar pohon ±3 langkah.</li></ul></li>
+      <li><h3>Memupuk</h3><ul>
+        <li>Bisa pupuk organik maupun kimia.</li>
+        <li>2 kali setahun: awal dan akhir musim hujan.</li>
+        <li>Tabur melingkar di sekitar pohon, jangan menempel di batang.</li>
+        <li>Bibit muda perlu dirawat lebih sering.</li></ul></li>
+      <li><h3>Panen</h3><ul>
+        <li>Petik buah yang <b>merah</b> saja, satu per satu dengan tangan, bertahap.</li>
+        <li>Pisahkan yang rusak. Rendam di air: yang mengapung biasanya kosong.</li>
+        <li>Segera jual atau olah, jangan ditunda lama.</li></ul></li>
+    </ol>
+
+    <div class="warna-buah" role="list" aria-label="Tingkat kematangan buah kopi">
+      <div role="listitem"><span class="buah" style="--w:#7A9A3A"></span><b>Hijau</b><p>Masih muda, jangan dipetik.</p></div>
+      <div role="listitem"><span class="buah" style="--w:#D9A92B"></span><b>Kuning</b><p>Setengah matang, tunggu dulu.</p></div>
+      <div role="listitem" class="pas"><span class="buah" style="--w:#B3261E"></span><b>Merah penuh</b><p>Matang, siap dipetik.</p></div>
+      <div role="listitem"><span class="buah" style="--w:#4A1418"></span><b>Merah kehitaman</b><p>Kelewat matang, jangan sampai telat.</p></div>
+    </div>
+    <p class="sumber">Materi dari sosialisasi budidaya kopi KKN-PPM UGM 2026.</p>
+
+    <div class="ajakan" hidden>
       <div><h3>Ingin ikut menumbuhkan kebun ini?</h3><p>Kami membuka peluang kerja sama untuk meningkatkan produksi biji kopi Gunung Gambar.</p></div>
       <a class="tombol emas" href="kemitraan.html">Lihat peluang kemitraan <span class="panah" aria-hidden="true">→</span></a>
     </div>
@@ -229,7 +270,7 @@
         <ol><li>Masukkan kopi, tuang semua air.</li><li>Aduk pelan, tutup, tunggu 4 menit.</li><li>Tekan saringan perlahan, lalu tuang.</li></ol>
       </article>
     </div>
-    <p class="catatan">Rekomendasi khusus untuk robusta Gunung Gambar: <span class="isian">[SARAN DARI PENYANGRAI / TPHP]</span></p>
+    <p class="catatan" hidden>Rekomendasi khusus untuk robusta Gunung Gambar: <span class="isian">[SARAN DARI PENYANGRAI / TPHP]</span></p>
   </div>
 </section>
 <div class="pita-bata" aria-hidden="true"></div>
@@ -244,7 +285,7 @@
       <address class="alamat">Padukuhan Gunung Gambar<br>Kalurahan Kampung, Kapanewon Ngawen<br>Kabupaten Gunungkidul, DIY</address>
       <a class="tombol utama" href="https://www.google.com/maps/search/?api=1&amp;query=-7.821304,110.671714">Buka di Google Maps <span class="panah" aria-hidden="true">→</span></a>
     </div>
-    <div class="kartu-kontak">
+    <div class="kartu-kontak" hidden>
       <h3>Hubungi kami</h3>
       <dl>
         <div><dt>WhatsApp</dt><dd><span class="isian">[NOMOR WA]</span></dd></div>
@@ -266,7 +307,7 @@
     </div>
     <div>
       <h3>Halaman</h3>
-      <ul><li><a href="#cerita">Cerita</a></li><li><a href="#kebun">Kebun</a></li><li><a href="#kopi">Kopi</a></li><li><a href="#seduh">Cara seduh</a></li></ul>
+      <ul><li><a href="#cerita">Cerita</a></li><li><a href="#kebun">Kebun</a></li><li><a href="#budidaya">Budidaya</a></li><li><a href="#seduh">Cara seduh</a></li></ul>
     </div>
     <div>
       <h3>Binaan</h3>
